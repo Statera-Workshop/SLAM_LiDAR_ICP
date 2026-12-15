@@ -1,0 +1,17 @@
+{
+ "name": "slam_icp",
+ "group": "SLAM",
+ "stage": "S-run",
+ "verdict": "pass",
+ "reason": "better than the trivial reference",
+ "metric": "ATE m",
+ "value": 0.8157,
+ "chance": 45.2387,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.006,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-16 07:48",
+ "notes": "per sequence [0.77, 1.44, 0.24] (standing still [18.34, 68.87, 48.5]), 200 frames"
+}
